@@ -15,7 +15,14 @@
       "name": "机器人ETF华夏"
     }
   },
-  "pending_orders": [],
+  "pending_orders": [
+    {
+      "code": "510050",
+      "side": "SELL",
+      "signal_date": "2026-12-11",
+      "reason": "持有满 20 日"
+    }
+  ],
   "trades": [
     {
       "code": "510050",
@@ -180,6 +187,12 @@
       "cash": 30212.9,
       "mv": 19766.9,
       "equity": 49979.8
+    },
+    {
+      "date": "2026-12-11",
+      "cash": 30212.9,
+      "mv": 19692.1,
+      "equity": 49905.0
     }
   ],
   "protections": {}
