@@ -1,22 +1,8 @@
 {
   "initial_cash": 50000.0,
-  "cash": 39902.9,
-  "positions": {
-    "562500": {
-      "shares": 12100,
-      "cost_price": 0.821,
-      "open_date": "2026-11-17",
-      "name": "机器人ETF华夏"
-    }
-  },
-  "pending_orders": [
-    {
-      "code": "562500",
-      "side": "SELL",
-      "signal_date": "2026-12-15",
-      "reason": "持有满 20 日"
-    }
-  ],
+  "cash": 50429.9,
+  "positions": {},
+  "pending_orders": [],
   "trades": [
     {
       "code": "510050",
@@ -53,6 +39,19 @@
       "close_price": 2.85,
       "pnl": -153.0,
       "pnl_pct": -0.0155,
+      "reason": "持有满 20 日"
+    },
+    {
+      "code": "562500",
+      "name": "机器人ETF华夏",
+      "side": "SELL",
+      "open_date": "2026-11-17",
+      "close_date": "2026-12-16",
+      "shares": 12100,
+      "open_price": 0.821,
+      "close_price": 0.87,
+      "pnl": 592.9,
+      "pnl_pct": 0.0597,
       "reason": "持有满 20 日"
     }
   ],
@@ -209,13 +208,13 @@
     },
     {
       "date": "2026-12-16",
-      "cash": 39902.9,
-      "mv": 9934.1,
-      "equity": 49837.0
+      "cash": 50429.9,
+      "mv": 0.0,
+      "equity": 50429.9
     }
   ],
   "protections": {
     "cooldown_510050": "2026-12-20",
-    "loss_streak": 1
+    "loss_streak": 0
   }
 }
