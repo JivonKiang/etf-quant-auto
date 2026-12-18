@@ -1,0 +1,36 @@
+2026-12-18 13:25:20 [INFO] etf_quant: ============================================================
+2026-12-18 13:25:20 [INFO] etf_quant: ETF 量化自动化系统启动（2026-12-18 13:25:20）
+2026-12-18 13:25:20 [INFO] etf_quant: 运行时间配置 15:05 / 时区 Asia/Shanghai
+2026-12-18 13:25:20 [INFO] etf_quant: 已缓存 510500 净值 3360 条（最新 2026-12-17）
+2026-12-18 13:25:21 [INFO] etf_quant: 已缓存 159915 净值 3681 条（最新 2026-12-17）
+2026-12-18 13:25:22 [INFO] etf_quant: 已缓存 510050 净值 5336 条（最新 2026-12-16）
+2026-12-18 13:25:22 [INFO] etf_quant: 已缓存 513100 净值 3277 条（最新 2026-12-16）
+2026-12-18 13:25:23 [INFO] etf_quant: 已缓存 513500 净值 3073 条（最新 2026-12-16）
+2026-12-18 13:25:23 [INFO] etf_quant: 已缓存 510880 净值 4877 条（最新 2026-12-17）
+2026-12-18 13:25:24 [INFO] etf_quant: 已缓存 512480 净值 1838 条（最新 2026-12-16）
+2026-12-18 13:25:24 [INFO] etf_quant: 已缓存 588000 净值 1491 条（最新 2026-12-17）
+2026-12-18 13:25:25 [INFO] etf_quant: 已缓存 159516 净值 830 条（最新 2026-12-17）
+2026-12-18 13:25:26 [INFO] etf_quant: 已缓存 510300 净值 3555 条（最新 2026-12-16）
+2026-12-18 13:25:27 [INFO] etf_quant: 已缓存 512000 净值 2505 条（最新 2026-12-17）
+2026-12-18 13:25:28 [INFO] etf_quant: 已缓存 562500 净值 1211 条（最新 2026-12-16）
+2026-12-18 13:25:38 [ERROR] etf_quant: 获取 510500 kline 失败，跳过：Remote end closed connection without response
+2026-12-18 13:25:48 [ERROR] etf_quant: 获取 159915 kline 失败，跳过：Remote end closed connection without response
+2026-12-18 13:26:05 [ERROR] etf_quant: 获取 510050 kline 失败，跳过：Remote end closed connection without response
+2026-12-18 13:26:15 [ERROR] etf_quant: 获取 513100 kline 失败，跳过：Remote end closed connection without response
+2026-12-18 13:26:23 [ERROR] etf_quant: 获取 513500 kline 失败，跳过：Remote end closed connection without response
+2026-12-18 13:26:33 [ERROR] etf_quant: 获取 510880 kline 失败，跳过：Remote end closed connection without response
+2026-12-18 13:26:41 [ERROR] etf_quant: 获取 512480 kline 失败，跳过：Remote end closed connection without response
+2026-12-18 13:26:49 [ERROR] etf_quant: 获取 588000 kline 失败，跳过：Remote end closed connection without response
+2026-12-18 13:26:58 [ERROR] etf_quant: 获取 159516 kline 失败，跳过：Remote end closed connection without response
+2026-12-18 13:27:06 [ERROR] etf_quant: 获取 510300 kline 失败，跳过：Remote end closed connection without response
+2026-12-18 13:27:14 [ERROR] etf_quant: 获取 512000 kline 失败，跳过：Remote end closed connection without response
+2026-12-18 13:27:22 [ERROR] etf_quant: 获取 562500 kline 失败，跳过：Remote end closed connection without response
+2026-12-18 13:27:22 [INFO] etf_quant: 模拟盘完成：2026-12-18 持仓 0 只 / 净值 50429.90 / 挂单 0
+2026-12-18 13:27:23 [INFO] etf_quant: 信息面完成：快讯 0 条，命中 0 条 → /home/runner/work/etf-quant-auto/etf-quant-auto/data/news/2026-12-18.json
+2026-12-18 13:27:23 [INFO] etf_quant: 报告已保存：/home/runner/work/etf-quant-auto/etf-quant-auto/data/signals/report_latest.md
+2026-12-18 13:27:23 [INFO] etf_quant: ============================================================
+2026-12-18 13:27:23 [INFO] etf_quant: 本次运行结束
+2026-12-18 13:27:25 [INFO] etf_quant: 已缓存 024418 净值 309 条（最新 2026-12-17）
+2026-12-18 13:27:27 [INFO] etf_quant: 已缓存 017997 净值 917 条（最新 2026-12-17）
+2026-12-18 13:27:28 [INFO] etf_quant: 已缓存 007531 净值 1830 条（最新 2026-12-17）
+2026-12-18 13:27:28 [INFO] etf_quant: 已缓存 020640 净值 678 条（最新 2026-12-17）
