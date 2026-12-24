@@ -2,7 +2,14 @@
   "initial_cash": 50000.0,
   "cash": 50429.9,
   "positions": {},
-  "pending_orders": [],
+  "pending_orders": [
+    {
+      "code": "513100",
+      "side": "BUY",
+      "signal_date": "2026-12-24",
+      "reason": "金叉+MACD>0"
+    }
+  ],
   "trades": [
     {
       "code": "510050",
@@ -238,6 +245,12 @@
     },
     {
       "date": "2026-12-23",
+      "cash": 50429.9,
+      "mv": 0.0,
+      "equity": 50429.9
+    },
+    {
+      "date": "2026-12-24",
       "cash": 50429.9,
       "mv": 0.0,
       "equity": 50429.9
