@@ -1,21 +1,21 @@
 {
   "initial_cash": 50000.0,
-  "cash": 50429.9,
-  "positions": {},
-  "pending_orders": [
-    {
-      "code": "513100",
-      "side": "BUY",
-      "signal_date": "2026-12-24",
-      "reason": "金叉+MACD>0"
+  "cash": 30607.500000000007,
+  "positions": {
+    "513100": {
+      "shares": 4400,
+      "cost_price": 2.247,
+      "open_date": "2026-12-28",
+      "name": "纳指ETF国泰"
     },
-    {
-      "code": "513500",
-      "side": "BUY",
-      "signal_date": "2026-12-25",
-      "reason": "金叉+MACD>0"
+    "513500": {
+      "shares": 3800,
+      "cost_price": 2.612,
+      "open_date": "2026-12-28",
+      "name": "标普500ETF博时"
     }
-  ],
+  },
+  "pending_orders": [],
   "trades": [
     {
       "code": "510050",
@@ -66,6 +66,30 @@
       "pnl": 592.9,
       "pnl_pct": 0.0597,
       "reason": "持有满 20 日"
+    },
+    {
+      "code": "513100",
+      "name": "纳指ETF国泰",
+      "side": "BUY",
+      "signal_date": "",
+      "open_date": "2026-12-28",
+      "shares": 4400,
+      "open_price": 2.247,
+      "amount": 9886.8,
+      "fee": 5.0,
+      "reason": "金叉+MACD>0"
+    },
+    {
+      "code": "513500",
+      "name": "标普500ETF博时",
+      "side": "BUY",
+      "signal_date": "",
+      "open_date": "2026-12-28",
+      "shares": 3800,
+      "open_price": 2.612,
+      "amount": 9925.6,
+      "fee": 5.0,
+      "reason": "金叉+MACD>0"
     }
   ],
   "nav_daily": [
@@ -266,6 +290,12 @@
       "cash": 50429.9,
       "mv": 0.0,
       "equity": 50429.9
+    },
+    {
+      "date": "2026-12-28",
+      "cash": 30607.5,
+      "mv": 19511.6,
+      "equity": 50119.1
     }
   ],
   "protections": {
